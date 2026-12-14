@@ -1,0 +1,660 @@
+1714497599  CLIENT 1: The clients selected for task are: 0 3 7 2 4 
+1714497599  CLIENT 2: The clients selected for task are: 7 6 1 4 3 
+1714497599  CLIENT 3: The clients selected for task are: 0 3 2 1 7 
+1714497599  CLIENT 4: The clients selected for task are: 0 1 4 7 3 
+1714497599  CLIENT 5: The clients selected for task are: 2 7 0 4 6 
+1714497599  CLIENT 6: The clients selected for task are: 4 1 7 3 6 
+1714497599  CLIENT 7: The clients selected for task are: 7 2 0 3 4 
+1714497599  CLIENT 8: The clients selected for task are: 4 6 3 7 0 
+1714497599  CLIENT 9: The clients selected for task are: 1 3 0 2 4 
+1714497599  CLIENT 10: The clients selected for task are: 2 0 3 7 4 
+1714497601 CLIENT 2: The maximum value sent to CLIENT 1 is: 98
+1714497601 CLIENT 5: The maximum value sent to CLIENT 1 is: 96
+1714497601 CLIENT 9: The maximum value sent to CLIENT 1 is: 99
+1714497601 CLIENT 4: The maximum value sent to CLIENT 1 is: 97
+1714497601 CLIENT 6: The maximum value sent to CLIENT 1 is: 100
+1714497601 CLIENT 9: The maximum value sent to CLIENT 2 is: 98
+1714497601 CLIENT 8: The maximum value sent to CLIENT 2 is: 96
+1714497601 CLIENT 3: The maximum value sent to CLIENT 2 is: 99
+1714497601 CLIENT 6: The maximum value sent to CLIENT 2 is: 97
+1714497601 CLIENT 5: The maximum value sent to CLIENT 2 is: 100
+1714497601 CLIENT 1: The maximum value sent to CLIENT 3 is: 98
+1714497601 CLIENT 5: The maximum value sent to CLIENT 3 is: 96
+1714497601 CLIENT 4: The maximum value sent to CLIENT 3 is: 99
+1714497601 CLIENT 2: The maximum value sent to CLIENT 3 is: 97
+1714497601 CLIENT 9: The maximum value sent to CLIENT 3 is: 100
+1714497601 CLIENT 1: The maximum value sent to CLIENT 4 is: 98
+1714497601 CLIENT 2: The maximum value sent to CLIENT 4 is: 96
+1714497601 CLIENT 6: The maximum value sent to CLIENT 4 is: 99
+1714497601 CLIENT 9: The maximum value sent to CLIENT 4 is: 97
+1714497601 CLIENT 5: The maximum value sent to CLIENT 4 is: 100
+1714497601 CLIENT 3: The maximum value sent to CLIENT 5 is: 98
+1714497601 CLIENT 9: The maximum value sent to CLIENT 5 is: 96
+1714497601 CLIENT 1: The maximum value sent to CLIENT 5 is: 99
+1714497601 CLIENT 6: The maximum value sent to CLIENT 5 is: 97
+1714497601 CLIENT 8: The maximum value sent to CLIENT 5 is: 100
+1714497601 CLIENT 5: The maximum value sent to CLIENT 6 is: 98
+1714497601 CLIENT 2: The maximum value sent to CLIENT 6 is: 96
+1714497601 CLIENT 9: The maximum value sent to CLIENT 6 is: 99
+1714497601 CLIENT 4: The maximum value sent to CLIENT 6 is: 97
+1714497601 CLIENT 8: The maximum value sent to CLIENT 6 is: 100
+1714497601 CLIENT 9: The maximum value sent to CLIENT 7 is: 98
+1714497601 CLIENT 3: The maximum value sent to CLIENT 7 is: 96
+1714497601 CLIENT 1: The maximum value sent to CLIENT 7 is: 99
+1714497601 CLIENT 4: The maximum value sent to CLIENT 7 is: 97
+1714497601 CLIENT 5: The maximum value sent to CLIENT 7 is: 100
+1714497601 CLIENT 5: The maximum value sent to CLIENT 8 is: 98
+1714497601 CLIENT 7: The maximum value sent to CLIENT 8 is: 96
+1714497601 CLIENT 4: The maximum value sent to CLIENT 8 is: 99
+1714497601 CLIENT 9: The maximum value sent to CLIENT 8 is: 97
+1714497601 CLIENT 1: The maximum value sent to CLIENT 8 is: 100
+1714497601 CLIENT 2: The maximum value sent to CLIENT 9 is: 98
+1714497601 CLIENT 4: The maximum value sent to CLIENT 9 is: 96
+1714497601 CLIENT 1: The maximum value sent to CLIENT 9 is: 99
+1714497601 CLIENT 3: The maximum value sent to CLIENT 9 is: 97
+1714497601 CLIENT 5: The maximum value sent to CLIENT 9 is: 100
+1714497601 CLIENT 3: The maximum value sent to CLIENT 10 is: 98
+1714497601 CLIENT 1: The maximum value sent to CLIENT 10 is: 96
+1714497601 CLIENT 4: The maximum value sent to CLIENT 10 is: 99
+1714497601 CLIENT 8: The maximum value sent to CLIENT 10 is: 97
+1714497601 CLIENT 5: The maximum value sent to CLIENT 10 is: 100
+1714497601  CLIENT 1: Value received from client 2 is: 98
+1714497601  CLIENT 1: Value received from client 5 is: 96
+1714497601  CLIENT 1: Value received from client 9 is: 99
+1714497601  CLIENT 1: Value received from client 4 is: 97
+1714497601  CLIENT 1: Value received from client 6 is: 100
+1714497601  CLIENT 1: Computed Maximum Value is 100
+1714497601  CLIENT 2: Value received from client 9 is: 98
+1714497601  CLIENT 2: Value received from client 8 is: 96
+1714497601  CLIENT 2: Value received from client 3 is: 99
+1714497601  CLIENT 2: Value received from client 6 is: 97
+1714497601  CLIENT 2: Value received from client 5 is: 100
+1714497601  CLIENT 2: Computed Maximum Value is 100
+1714497601  CLIENT 3: Value received from client 1 is: 98
+1714497601  CLIENT 3: Value received from client 5 is: 96
+1714497601  CLIENT 3: Value received from client 4 is: 99
+1714497601  CLIENT 3: Value received from client 2 is: 97
+1714497601  CLIENT 3: Value received from client 9 is: 100
+1714497601  CLIENT 3: Computed Maximum Value is 100
+1714497601  CLIENT 4: Value received from client 1 is: 98
+1714497601  CLIENT 4: Value received from client 2 is: 96
+1714497601  CLIENT 4: Value received from client 6 is: 99
+1714497601  CLIENT 4: Value received from client 9 is: 97
+1714497601  CLIENT 4: Value received from client 5 is: 100
+1714497601  CLIENT 4: Computed Maximum Value is 100
+1714497601  CLIENT 5: Value received from client 3 is: 98
+1714497601  CLIENT 5: Value received from client 9 is: 96
+1714497601  CLIENT 5: Value received from client 1 is: 99
+1714497601  CLIENT 5: Value received from client 6 is: 97
+1714497601  CLIENT 5: Value received from client 8 is: 100
+1714497601  CLIENT 5: Computed Maximum Value is 100
+1714497601  CLIENT 6: Value received from client 5 is: 98
+1714497601  CLIENT 6: Value received from client 2 is: 96
+1714497601  CLIENT 6: Value received from client 9 is: 99
+1714497601  CLIENT 6: Value received from client 4 is: 97
+1714497601  CLIENT 6: Value received from client 8 is: 100
+1714497601  CLIENT 6: Computed Maximum Value is 100
+1714497601  CLIENT 7: Value received from client 9 is: 98
+1714497601  CLIENT 7: Value received from client 3 is: 96
+1714497601  CLIENT 7: Value received from client 1 is: 99
+1714497601  CLIENT 7: Value received from client 4 is: 97
+1714497601  CLIENT 7: Value received from client 5 is: 100
+1714497601  CLIENT 7: Computed Maximum Value is 100
+1714497601  CLIENT 8: Value received from client 5 is: 98
+1714497601  CLIENT 8: Value received from client 7 is: 96
+1714497601  CLIENT 8: Value received from client 4 is: 99
+1714497601  CLIENT 8: Value received from client 9 is: 97
+1714497601  CLIENT 8: Value received from client 1 is: 100
+1714497601  CLIENT 8: Computed Maximum Value is 100
+1714497601  CLIENT 9: Value received from client 2 is: 98
+1714497601  CLIENT 9: Value received from client 4 is: 96
+1714497601  CLIENT 9: Value received from client 1 is: 99
+1714497601  CLIENT 9: Value received from client 3 is: 97
+1714497601  CLIENT 9: Value received from client 5 is: 100
+1714497601  CLIENT 9: Computed Maximum Value is 100
+1714497601  CLIENT 10: Value received from client 3 is: 98
+1714497601  CLIENT 10: Value received from client 1 is: 96
+1714497601  CLIENT 10: Value received from client 4 is: 99
+1714497601  CLIENT 10: Value received from client 8 is: 97
+1714497601  CLIENT 10: Value received from client 5 is: 100
+1714497601  CLIENT 10: Computed Maximum Value is 100
+1714497601  CLIENT 10 Terminated.
+1714497601  CLIENT 1 Terminated.
+1714497601  CLIENT 2 Terminated.
+1714497601  CLIENT 3 Terminated.
+1714497601  CLIENT 4 Terminated.
+1714497601  CLIENT 5 Terminated.
+1714497601  CLIENT 6 Terminated.
+1714497601  CLIENT 7 Terminated.
+1714497601  CLIENT 8 Terminated.
+1714497601  CLIENT 9 Terminated.
+1714498031  CLIENT 1: The clients selected for task are: 0 3 7 2 4 
+1714498031  CLIENT 2: The clients selected for task are: 7 6 1 4 3 
+1714498031  CLIENT 3: The clients selected for task are: 0 3 2 1 7 
+1714498031  CLIENT 4: The clients selected for task are: 0 1 4 7 3 
+1714498031  CLIENT 5: The clients selected for task are: 2 7 0 4 6 
+1714498031  CLIENT 6: The clients selected for task are: 4 1 7 3 6 
+1714498031  CLIENT 7: The clients selected for task are: 7 2 0 3 4 
+1714498031  CLIENT 8: The clients selected for task are: 4 6 3 7 0 
+1714498031  CLIENT 9: The clients selected for task are: 1 3 0 2 4 
+1714498031  CLIENT 10: The clients selected for task are: 2 0 3 7 9 
+1714498055  CLIENT 1: The clients selected for task are: 0 3 7 2 4 
+1714498055  CLIENT 2: The clients selected for task are: 7 6 1 4 3 
+1714498055  CLIENT 3: The clients selected for task are: 0 3 2 1 7 
+1714498055  CLIENT 4: The clients selected for task are: 0 1 4 7 3 
+1714498055  CLIENT 5: The clients selected for task are: 2 7 0 4 6 
+1714498055  CLIENT 6: The clients selected for task are: 4 1 7 3 6 
+1714498055  CLIENT 7: The clients selected for task are: 7 2 0 3 4 
+1714498055  CLIENT 8: The clients selected for task are: 4 6 3 7 0 
+1714498055  CLIENT 9: The clients selected for task are: 1 3 0 2 4 
+1714498055  CLIENT 10: The clients selected for task are: 2 0 3 7 4 
+1714498058 CLIENT 2: The maximum value sent to CLIENT 1 is: 98
+1714498058 CLIENT 5: The maximum value sent to CLIENT 1 is: 96
+1714498058 CLIENT 9: The maximum value sent to CLIENT 1 is: 99
+1714498058 CLIENT 4: The maximum value sent to CLIENT 1 is: 97
+1714498058 CLIENT 6: The maximum value sent to CLIENT 1 is: 100
+1714498058 CLIENT 9: The maximum value sent to CLIENT 2 is: 98
+1714498058 CLIENT 8: The maximum value sent to CLIENT 2 is: 96
+1714498058 CLIENT 3: The maximum value sent to CLIENT 2 is: 99
+1714498058 CLIENT 6: The maximum value sent to CLIENT 2 is: 97
+1714498058 CLIENT 5: The maximum value sent to CLIENT 2 is: 100
+1714498058 CLIENT 1: The maximum value sent to CLIENT 3 is: 98
+1714498058 CLIENT 5: The maximum value sent to CLIENT 3 is: 96
+1714498058 CLIENT 4: The maximum value sent to CLIENT 3 is: 99
+1714498058 CLIENT 2: The maximum value sent to CLIENT 3 is: 97
+1714498058 CLIENT 9: The maximum value sent to CLIENT 3 is: 100
+1714498058 CLIENT 1: The maximum value sent to CLIENT 4 is: 98
+1714498058 CLIENT 2: The maximum value sent to CLIENT 4 is: 96
+1714498058 CLIENT 6: The maximum value sent to CLIENT 4 is: 99
+1714498058 CLIENT 9: The maximum value sent to CLIENT 4 is: 97
+1714498058 CLIENT 5: The maximum value sent to CLIENT 4 is: 100
+1714498058 CLIENT 3: The maximum value sent to CLIENT 5 is: 98
+1714498058 CLIENT 9: The maximum value sent to CLIENT 5 is: 96
+1714498058 CLIENT 1: The maximum value sent to CLIENT 5 is: 99
+1714498058 CLIENT 6: The maximum value sent to CLIENT 5 is: 97
+1714498058 CLIENT 8: The maximum value sent to CLIENT 5 is: 100
+1714498058 CLIENT 5: The maximum value sent to CLIENT 6 is: 98
+1714498058 CLIENT 2: The maximum value sent to CLIENT 6 is: 96
+1714498058 CLIENT 9: The maximum value sent to CLIENT 6 is: 99
+1714498058 CLIENT 4: The maximum value sent to CLIENT 6 is: 97
+1714498058 CLIENT 8: The maximum value sent to CLIENT 6 is: 100
+1714498058 CLIENT 9: The maximum value sent to CLIENT 7 is: 98
+1714498058 CLIENT 3: The maximum value sent to CLIENT 7 is: 96
+1714498058 CLIENT 1: The maximum value sent to CLIENT 7 is: 99
+1714498058 CLIENT 4: The maximum value sent to CLIENT 7 is: 97
+1714498058 CLIENT 5: The maximum value sent to CLIENT 7 is: 100
+1714498058 CLIENT 5: The maximum value sent to CLIENT 8 is: 98
+1714498058 CLIENT 7: The maximum value sent to CLIENT 8 is: 96
+1714498058 CLIENT 4: The maximum value sent to CLIENT 8 is: 99
+1714498058 CLIENT 9: The maximum value sent to CLIENT 8 is: 97
+1714498058 CLIENT 1: The maximum value sent to CLIENT 8 is: 100
+1714498058 CLIENT 2: The maximum value sent to CLIENT 9 is: 98
+1714498058 CLIENT 4: The maximum value sent to CLIENT 9 is: 96
+1714498058 CLIENT 1: The maximum value sent to CLIENT 9 is: 99
+1714498058 CLIENT 3: The maximum value sent to CLIENT 9 is: 97
+1714498058 CLIENT 5: The maximum value sent to CLIENT 9 is: 100
+1714498058 CLIENT 3: The maximum value sent to CLIENT 10 is: 98
+1714498058 CLIENT 1: The maximum value sent to CLIENT 10 is: 96
+1714498058 CLIENT 4: The maximum value sent to CLIENT 10 is: 99
+1714498058 CLIENT 8: The maximum value sent to CLIENT 10 is: 97
+1714498058 CLIENT 5: The maximum value sent to CLIENT 10 is: 100
+1714498058  CLIENT 1: Value received from client 2 is: 98
+1714498058  CLIENT 1: Value received from client 5 is: 96
+1714498058  CLIENT 1: Value received from client 9 is: 99
+1714498058  CLIENT 1: Value received from client 4 is: 97
+1714498058  CLIENT 1: Value received from client 6 is: 100
+1714498058  CLIENT 1: Computed Maximum Value is 100
+1714498058  CLIENT 2: Value received from client 9 is: 98
+1714498058  CLIENT 2: Value received from client 8 is: 96
+1714498058  CLIENT 2: Value received from client 3 is: 99
+1714498058  CLIENT 2: Value received from client 6 is: 97
+1714498058  CLIENT 2: Value received from client 5 is: 100
+1714498058  CLIENT 2: Computed Maximum Value is 100
+1714498058  CLIENT 3: Value received from client 1 is: 98
+1714498058  CLIENT 3: Value received from client 5 is: 96
+1714498058  CLIENT 3: Value received from client 4 is: 99
+1714498058  CLIENT 3: Value received from client 2 is: 97
+1714498058  CLIENT 3: Value received from client 9 is: 100
+1714498058  CLIENT 3: Computed Maximum Value is 100
+1714498058  CLIENT 4: Value received from client 1 is: 98
+1714498058  CLIENT 4: Value received from client 2 is: 96
+1714498058  CLIENT 4: Value received from client 6 is: 99
+1714498058  CLIENT 4: Value received from client 9 is: 97
+1714498058  CLIENT 4: Value received from client 5 is: 100
+1714498058  CLIENT 4: Computed Maximum Value is 100
+1714498058  CLIENT 5: Value received from client 3 is: 98
+1714498058  CLIENT 5: Value received from client 9 is: 96
+1714498058  CLIENT 5: Value received from client 1 is: 99
+1714498058  CLIENT 5: Value received from client 6 is: 97
+1714498058  CLIENT 5: Value received from client 8 is: 100
+1714498058  CLIENT 5: Computed Maximum Value is 100
+1714498058  CLIENT 6: Value received from client 5 is: 98
+1714498058  CLIENT 6: Value received from client 2 is: 96
+1714498058  CLIENT 6: Value received from client 9 is: 99
+1714498058  CLIENT 6: Value received from client 4 is: 97
+1714498058  CLIENT 6: Value received from client 8 is: 100
+1714498058  CLIENT 6: Computed Maximum Value is 100
+1714498058  CLIENT 7: Value received from client 9 is: 98
+1714498058  CLIENT 7: Value received from client 3 is: 96
+1714498058  CLIENT 7: Value received from client 1 is: 99
+1714498058  CLIENT 7: Value received from client 4 is: 97
+1714498058  CLIENT 7: Value received from client 5 is: 100
+1714498058  CLIENT 7: Computed Maximum Value is 100
+1714498058  CLIENT 8: Value received from client 5 is: 98
+1714498058  CLIENT 8: Value received from client 7 is: 96
+1714498058  CLIENT 8: Value received from client 4 is: 99
+1714498058  CLIENT 8: Value received from client 9 is: 97
+1714498058  CLIENT 8: Value received from client 1 is: 100
+1714498058  CLIENT 8: Computed Maximum Value is 100
+1714498058  CLIENT 9: Value received from client 2 is: 98
+1714498058  CLIENT 9: Value received from client 4 is: 96
+1714498058  CLIENT 9: Value received from client 1 is: 99
+1714498058  CLIENT 9: Value received from client 3 is: 97
+1714498058  CLIENT 9: Value received from client 5 is: 100
+1714498058  CLIENT 9: Computed Maximum Value is 100
+1714498058  CLIENT 10: Value received from client 3 is: 98
+1714498058  CLIENT 10: Value received from client 1 is: 96
+1714498058  CLIENT 10: Value received from client 4 is: 99
+1714498058  CLIENT 10: Value received from client 8 is: 97
+1714498058  CLIENT 10: Value received from client 5 is: 100
+1714498058  CLIENT 10: Computed Maximum Value is 100
+1714498058  CLIENT 10 Terminated.
+1714498058  CLIENT 1 Terminated.
+1714498058  CLIENT 2 Terminated.
+1714498058  CLIENT 3 Terminated.
+1714498058  CLIENT 4 Terminated.
+1714498058  CLIENT 5 Terminated.
+1714498058  CLIENT 6 Terminated.
+1714498058  CLIENT 7 Terminated.
+1714498058  CLIENT 8 Terminated.
+1714498058  CLIENT 9 Terminated.
+1714498145  CLIENT 1: The clients selected for task are: 0 3 7 2 4 
+1714498145  CLIENT 2: The clients selected for task are: 7 6 8 1 4 
+1714498145  CLIENT 3: The clients selected for task are: 3 0 2 1 7 
+1714498145  CLIENT 4: The clients selected for task are: 0 1 4 7 3 
+1714498145  CLIENT 5: The clients selected for task are: 2 7 0 4 6 
+1714498145  CLIENT 6: The clients selected for task are: 4 1 7 3 6 
+1714498145  CLIENT 7: The clients selected for task are: 7 2 0 3 4 
+1714498145  CLIENT 8: The clients selected for task are: 4 6 3 7 0 
+1714498145  CLIENT 9: The clients selected for task are: 1 3 0 2 4 
+1714498145  CLIENT 10: The clients selected for task are: 2 0 3 7 4 
+1714498152 CLIENT 2: The maximum value sent to CLIENT 1 is: 98
+1714498152 CLIENT 5: The maximum value sent to CLIENT 1 is: 96
+1714498152 CLIENT 9: The maximum value sent to CLIENT 1 is: 99
+1714498152 CLIENT 4: The maximum value sent to CLIENT 1 is: 97
+1714498152 CLIENT 6: The maximum value sent to CLIENT 1 is: 100
+1714498152 CLIENT 9: The maximum value sent to CLIENT 2 is: 98
+1714498152 CLIENT 8: The maximum value sent to CLIENT 2 is: 96
+1714498152 CLIENT 10: The maximum value sent to CLIENT 2 is: 99
+1714498152 CLIENT 3: The maximum value sent to CLIENT 2 is: 97
+1714498152 CLIENT 6: The maximum value sent to CLIENT 2 is: 100
+1714498152 CLIENT 5: The maximum value sent to CLIENT 3 is: 98
+1714498152 CLIENT 1: The maximum value sent to CLIENT 3 is: 96
+1714498152 CLIENT 4: The maximum value sent to CLIENT 3 is: 99
+1714498152 CLIENT 2: The maximum value sent to CLIENT 3 is: 97
+1714498152 CLIENT 9: The maximum value sent to CLIENT 3 is: 100
+1714498152 CLIENT 1: The maximum value sent to CLIENT 4 is: 98
+1714498152 CLIENT 2: The maximum value sent to CLIENT 4 is: 96
+1714498152 CLIENT 6: The maximum value sent to CLIENT 4 is: 99
+1714498152 CLIENT 9: The maximum value sent to CLIENT 4 is: 97
+1714498152 CLIENT 5: The maximum value sent to CLIENT 4 is: 100
+1714498152 CLIENT 3: The maximum value sent to CLIENT 5 is: 98
+1714498152 CLIENT 9: The maximum value sent to CLIENT 5 is: 96
+1714498152 CLIENT 1: The maximum value sent to CLIENT 5 is: 99
+1714498152 CLIENT 6: The maximum value sent to CLIENT 5 is: 97
+1714498152 CLIENT 8: The maximum value sent to CLIENT 5 is: 100
+1714498152 CLIENT 5: The maximum value sent to CLIENT 6 is: 98
+1714498152 CLIENT 2: The maximum value sent to CLIENT 6 is: 96
+1714498152 CLIENT 9: The maximum value sent to CLIENT 6 is: 99
+1714498152 CLIENT 4: The maximum value sent to CLIENT 6 is: 97
+1714498152 CLIENT 8: The maximum value sent to CLIENT 6 is: 100
+1714498152 CLIENT 9: The maximum value sent to CLIENT 7 is: 98
+1714498152 CLIENT 3: The maximum value sent to CLIENT 7 is: 96
+1714498152 CLIENT 1: The maximum value sent to CLIENT 7 is: 99
+1714498152 CLIENT 4: The maximum value sent to CLIENT 7 is: 97
+1714498152 CLIENT 5: The maximum value sent to CLIENT 7 is: 100
+1714498152 CLIENT 5: The maximum value sent to CLIENT 8 is: 98
+1714498152 CLIENT 7: The maximum value sent to CLIENT 8 is: 96
+1714498152 CLIENT 4: The maximum value sent to CLIENT 8 is: 99
+1714498152 CLIENT 9: The maximum value sent to CLIENT 8 is: 97
+1714498152 CLIENT 1: The maximum value sent to CLIENT 8 is: 100
+1714498152 CLIENT 2: The maximum value sent to CLIENT 9 is: 98
+1714498152 CLIENT 4: The maximum value sent to CLIENT 9 is: 96
+1714498152 CLIENT 1: The maximum value sent to CLIENT 9 is: 99
+1714498152 CLIENT 3: The maximum value sent to CLIENT 9 is: 97
+1714498152 CLIENT 5: The maximum value sent to CLIENT 9 is: 100
+1714498152 CLIENT 3: The maximum value sent to CLIENT 10 is: 98
+1714498152 CLIENT 1: The maximum value sent to CLIENT 10 is: 96
+1714498152 CLIENT 4: The maximum value sent to CLIENT 10 is: 99
+1714498152 CLIENT 8: The maximum value sent to CLIENT 10 is: 97
+1714498152 CLIENT 5: The maximum value sent to CLIENT 10 is: 100
+1714498152  CLIENT 1: Value received from client 2 is: 98
+1714498152  CLIENT 1: Value received from client 5 is: 96
+1714498152  CLIENT 1: Value received from client 9 is: 99
+1714498152  CLIENT 1: Value received from client 4 is: 97
+1714498152  CLIENT 1: Value received from client 6 is: 100
+1714498152  CLIENT 1: Computed Maximum Value is 100
+1714498152  CLIENT 2: Value received from client 9 is: 98
+1714498152  CLIENT 2: Value received from client 8 is: 96
+1714498152  CLIENT 2: Value received from client 10 is: 99
+1714498152  CLIENT 2: Value received from client 3 is: 97
+1714498152  CLIENT 2: Value received from client 6 is: 100
+1714498152  CLIENT 2: Computed Maximum Value is 100
+1714498152  CLIENT 3: Value received from client 5 is: 98
+1714498152  CLIENT 3: Value received from client 1 is: 96
+1714498152  CLIENT 3: Value received from client 4 is: 99
+1714498152  CLIENT 3: Value received from client 2 is: 97
+1714498152  CLIENT 3: Value received from client 9 is: 100
+1714498152  CLIENT 3: Computed Maximum Value is 100
+1714498152  CLIENT 4: Value received from client 1 is: 98
+1714498152  CLIENT 4: Value received from client 2 is: 96
+1714498152  CLIENT 4: Value received from client 6 is: 99
+1714498152  CLIENT 4: Value received from client 9 is: 97
+1714498152  CLIENT 4: Value received from client 5 is: 100
+1714498152  CLIENT 4: Computed Maximum Value is 100
+1714498152  CLIENT 5: Value received from client 3 is: 98
+1714498152  CLIENT 5: Value received from client 9 is: 96
+1714498152  CLIENT 5: Value received from client 1 is: 99
+1714498152  CLIENT 5: Value received from client 6 is: 97
+1714498152  CLIENT 5: Value received from client 8 is: 100
+1714498152  CLIENT 5: Computed Maximum Value is 100
+1714498152  CLIENT 6: Value received from client 5 is: 98
+1714498152  CLIENT 6: Value received from client 2 is: 96
+1714498152  CLIENT 6: Value received from client 9 is: 99
+1714498152  CLIENT 6: Value received from client 4 is: 97
+1714498152  CLIENT 6: Value received from client 8 is: 100
+1714498152  CLIENT 6: Computed Maximum Value is 100
+1714498152  CLIENT 7: Value received from client 9 is: 98
+1714498152  CLIENT 7: Value received from client 3 is: 96
+1714498152  CLIENT 7: Value received from client 1 is: 99
+1714498152  CLIENT 7: Value received from client 4 is: 97
+1714498152  CLIENT 7: Value received from client 5 is: 100
+1714498152  CLIENT 7: Computed Maximum Value is 100
+1714498152  CLIENT 8: Value received from client 5 is: 98
+1714498152  CLIENT 8: Value received from client 7 is: 96
+1714498152  CLIENT 8: Value received from client 4 is: 99
+1714498152  CLIENT 8: Value received from client 9 is: 97
+1714498152  CLIENT 8: Value received from client 1 is: 100
+1714498152  CLIENT 8: Computed Maximum Value is 100
+1714498152  CLIENT 9: Value received from client 2 is: 98
+1714498152  CLIENT 9: Value received from client 4 is: 96
+1714498152  CLIENT 9: Value received from client 1 is: 99
+1714498152  CLIENT 9: Value received from client 3 is: 97
+1714498152  CLIENT 9: Value received from client 5 is: 100
+1714498152  CLIENT 9: Computed Maximum Value is 100
+1714498152  CLIENT 10: Value received from client 3 is: 98
+1714498152  CLIENT 10: Value received from client 1 is: 96
+1714498152  CLIENT 10: Value received from client 4 is: 99
+1714498152  CLIENT 10: Value received from client 8 is: 97
+1714498152  CLIENT 10: Value received from client 5 is: 100
+1714498152  CLIENT 10: Computed Maximum Value is 100
+1714498152  CLIENT 10 Terminated.
+1714498152  CLIENT 1 Terminated.
+1714498152  CLIENT 2 Terminated.
+1714498152  CLIENT 3 Terminated.
+1714498152  CLIENT 4 Terminated.
+1714498152  CLIENT 5 Terminated.
+1714498152  CLIENT 6 Terminated.
+1714498152  CLIENT 7 Terminated.
+1714498152  CLIENT 8 Terminated.
+1714498152  CLIENT 9 Terminated.
+1714499049  CLIENT 1: The clients selected for task are: 0 3 7 2 4 
+1714499049  CLIENT 2: The clients selected for task are: 7 6 1 4 3 
+1714499049  CLIENT 3: The clients selected for task are: 0 3 2 1 7 
+1714499049  CLIENT 4: The clients selected for task are: 0 1 4 7 3 
+1714499049  CLIENT 5: The clients selected for task are: 2 7 0 4 6 
+1714499049  CLIENT 6: The clients selected for task are: 4 1 7 3 6 
+1714499049  CLIENT 7: The clients selected for task are: 7 2 0 3 4 
+1714499049  CLIENT 8: The clients selected for task are: 4 6 3 7 0 
+1714499049  CLIENT 9: The clients selected for task are: 1 3 0 2 4 
+1714499049  CLIENT 10: The clients selected for task are: 2 0 3 7 4 
+1714499052 CLIENT 2: The maximum value sent to CLIENT 1 is: 98
+1714499052 CLIENT 5: The maximum value sent to CLIENT 1 is: 96
+1714499052 CLIENT 9: The maximum value sent to CLIENT 1 is: 99
+1714499052 CLIENT 4: The maximum value sent to CLIENT 1 is: 97
+1714499052 CLIENT 6: The maximum value sent to CLIENT 1 is: 100
+1714499052 CLIENT 9: The maximum value sent to CLIENT 2 is: 98
+1714499052 CLIENT 8: The maximum value sent to CLIENT 2 is: 96
+1714499052 CLIENT 3: The maximum value sent to CLIENT 2 is: 99
+1714499052 CLIENT 6: The maximum value sent to CLIENT 2 is: 97
+1714499052 CLIENT 5: The maximum value sent to CLIENT 2 is: 100
+1714499052 CLIENT 1: The maximum value sent to CLIENT 3 is: 98
+1714499052 CLIENT 5: The maximum value sent to CLIENT 3 is: 96
+1714499052 CLIENT 4: The maximum value sent to CLIENT 3 is: 99
+1714499052 CLIENT 2: The maximum value sent to CLIENT 3 is: 97
+1714499052 CLIENT 9: The maximum value sent to CLIENT 3 is: 100
+1714499052 CLIENT 1: The maximum value sent to CLIENT 4 is: 98
+1714499052 CLIENT 2: The maximum value sent to CLIENT 4 is: 96
+1714499052 CLIENT 6: The maximum value sent to CLIENT 4 is: 99
+1714499052 CLIENT 9: The maximum value sent to CLIENT 4 is: 97
+1714499052 CLIENT 5: The maximum value sent to CLIENT 4 is: 100
+1714499052 CLIENT 3: The maximum value sent to CLIENT 5 is: 98
+1714499052 CLIENT 9: The maximum value sent to CLIENT 5 is: 96
+1714499052 CLIENT 1: The maximum value sent to CLIENT 5 is: 99
+1714499052 CLIENT 6: The maximum value sent to CLIENT 5 is: 97
+1714499052 CLIENT 8: The maximum value sent to CLIENT 5 is: 100
+1714499052 CLIENT 5: The maximum value sent to CLIENT 6 is: 98
+1714499052 CLIENT 2: The maximum value sent to CLIENT 6 is: 96
+1714499052 CLIENT 9: The maximum value sent to CLIENT 6 is: 99
+1714499052 CLIENT 4: The maximum value sent to CLIENT 6 is: 97
+1714499052 CLIENT 8: The maximum value sent to CLIENT 6 is: 100
+1714499052 CLIENT 9: The maximum value sent to CLIENT 7 is: 98
+1714499052 CLIENT 3: The maximum value sent to CLIENT 7 is: 96
+1714499052 CLIENT 1: The maximum value sent to CLIENT 7 is: 99
+1714499052 CLIENT 4: The maximum value sent to CLIENT 7 is: 97
+1714499052 CLIENT 5: The maximum value sent to CLIENT 7 is: 100
+1714499052 CLIENT 5: The maximum value sent to CLIENT 8 is: 98
+1714499052 CLIENT 7: The maximum value sent to CLIENT 8 is: 96
+1714499052 CLIENT 4: The maximum value sent to CLIENT 8 is: 99
+1714499052 CLIENT 9: The maximum value sent to CLIENT 8 is: 97
+1714499052 CLIENT 1: The maximum value sent to CLIENT 8 is: 100
+1714499052 CLIENT 2: The maximum value sent to CLIENT 9 is: 98
+1714499052 CLIENT 4: The maximum value sent to CLIENT 9 is: 96
+1714499052 CLIENT 1: The maximum value sent to CLIENT 9 is: 99
+1714499052 CLIENT 3: The maximum value sent to CLIENT 9 is: 97
+1714499052 CLIENT 5: The maximum value sent to CLIENT 9 is: 100
+1714499052 CLIENT 3: The maximum value sent to CLIENT 10 is: 98
+1714499052 CLIENT 1: The maximum value sent to CLIENT 10 is: 96
+1714499052 CLIENT 4: The maximum value sent to CLIENT 10 is: 99
+1714499052 CLIENT 8: The maximum value sent to CLIENT 10 is: 97
+1714499052 CLIENT 5: The maximum value sent to CLIENT 10 is: 100
+1714499052  CLIENT 1: Value received from client 2 is: 98
+1714499052  CLIENT 1: Value received from client 5 is: 96
+1714499052  CLIENT 1: Value received from client 9 is: 99
+1714499052  CLIENT 1: Value received from client 4 is: 97
+1714499052  CLIENT 1: Value received from client 6 is: 100
+1714499052  CLIENT 1: Computed Maximum Value is 100
+1714499052  CLIENT 2: Value received from client 9 is: 98
+1714499052  CLIENT 2: Value received from client 8 is: 96
+1714499052  CLIENT 2: Value received from client 3 is: 99
+1714499052  CLIENT 2: Value received from client 6 is: 97
+1714499052  CLIENT 2: Value received from client 5 is: 100
+1714499052  CLIENT 2: Computed Maximum Value is 100
+1714499052  CLIENT 3: Value received from client 1 is: 98
+1714499052  CLIENT 3: Value received from client 5 is: 96
+1714499052  CLIENT 3: Value received from client 4 is: 99
+1714499052  CLIENT 3: Value received from client 2 is: 97
+1714499052  CLIENT 3: Value received from client 9 is: 100
+1714499052  CLIENT 3: Computed Maximum Value is 100
+1714499052  CLIENT 4: Value received from client 1 is: 98
+1714499052  CLIENT 4: Value received from client 2 is: 96
+1714499052  CLIENT 4: Value received from client 6 is: 99
+1714499052  CLIENT 4: Value received from client 9 is: 97
+1714499052  CLIENT 4: Value received from client 5 is: 100
+1714499052  CLIENT 4: Computed Maximum Value is 100
+1714499052  CLIENT 5: Value received from client 3 is: 98
+1714499052  CLIENT 5: Value received from client 9 is: 96
+1714499052  CLIENT 5: Value received from client 1 is: 99
+1714499052  CLIENT 5: Value received from client 6 is: 97
+1714499052  CLIENT 5: Value received from client 8 is: 100
+1714499052  CLIENT 5: Computed Maximum Value is 100
+1714499052  CLIENT 6: Value received from client 5 is: 98
+1714499052  CLIENT 6: Value received from client 2 is: 96
+1714499052  CLIENT 6: Value received from client 9 is: 99
+1714499052  CLIENT 6: Value received from client 4 is: 97
+1714499052  CLIENT 6: Value received from client 8 is: 100
+1714499052  CLIENT 6: Computed Maximum Value is 100
+1714499052  CLIENT 7: Value received from client 9 is: 98
+1714499052  CLIENT 7: Value received from client 3 is: 96
+1714499052  CLIENT 7: Value received from client 1 is: 99
+1714499052  CLIENT 7: Value received from client 4 is: 97
+1714499052  CLIENT 7: Value received from client 5 is: 100
+1714499052  CLIENT 7: Computed Maximum Value is 100
+1714499052  CLIENT 8: Value received from client 5 is: 98
+1714499052  CLIENT 8: Value received from client 7 is: 96
+1714499052  CLIENT 8: Value received from client 4 is: 99
+1714499052  CLIENT 8: Value received from client 9 is: 97
+1714499052  CLIENT 8: Value received from client 1 is: 100
+1714499052  CLIENT 8: Computed Maximum Value is 100
+1714499052  CLIENT 9: Value received from client 2 is: 98
+1714499052  CLIENT 9: Value received from client 4 is: 96
+1714499052  CLIENT 9: Value received from client 1 is: 99
+1714499052  CLIENT 9: Value received from client 3 is: 97
+1714499052  CLIENT 9: Value received from client 5 is: 100
+1714499052  CLIENT 9: Computed Maximum Value is 100
+1714499052  CLIENT 10: Value received from client 3 is: 98
+1714499052  CLIENT 10: Value received from client 1 is: 96
+1714499052  CLIENT 10: Value received from client 4 is: 99
+1714499052  CLIENT 10: Value received from client 8 is: 97
+1714499052  CLIENT 10: Value received from client 5 is: 100
+1714499052  CLIENT 10: Computed Maximum Value is 100
+1714499052  CLIENT 10 Terminated.
+1714499052  CLIENT 1 Terminated.
+1714499052  CLIENT 2 Terminated.
+1714499052  CLIENT 3 Terminated.
+1714499052  CLIENT 4 Terminated.
+1714499052  CLIENT 5 Terminated.
+1714499052  CLIENT 6 Terminated.
+1714499052  CLIENT 7 Terminated.
+1714499052  CLIENT 8 Terminated.
+1714499052  CLIENT 9 Terminated.
+1714499133  CLIENT 1: The clients selected for task are: 0 3 7 2 4 
+1714499133  CLIENT 2: The clients selected for task are: 7 6 1 4 3 
+1714499133  CLIENT 3: The clients selected for task are: 0 3 2 1 7 
+1714499133  CLIENT 4: The clients selected for task are: 0 1 4 7 3 
+1714499133  CLIENT 5: The clients selected for task are: 2 7 0 4 6 
+1714499133  CLIENT 6: The clients selected for task are: 4 1 7 3 6 
+1714499133  CLIENT 7: The clients selected for task are: 7 2 0 3 4 
+1714499133  CLIENT 8: The clients selected for task are: 4 6 3 7 0 
+1714499133  CLIENT 9: The clients selected for task are: 1 3 0 2 4 
+1714499133  CLIENT 10: The clients selected for task are: 2 0 3 7 4 
+1714499135 CLIENT 2: The maximum value sent to CLIENT 1 is: 98
+1714499135 CLIENT 5: The maximum value sent to CLIENT 1 is: 96
+1714499135 CLIENT 9: The maximum value sent to CLIENT 1 is: 99
+1714499135 CLIENT 4: The maximum value sent to CLIENT 1 is: 97
+1714499135 CLIENT 6: The maximum value sent to CLIENT 1 is: 100
+1714499135 CLIENT 9: The maximum value sent to CLIENT 2 is: 98
+1714499135 CLIENT 8: The maximum value sent to CLIENT 2 is: 96
+1714499135 CLIENT 3: The maximum value sent to CLIENT 2 is: 99
+1714499135 CLIENT 6: The maximum value sent to CLIENT 2 is: 97
+1714499135 CLIENT 5: The maximum value sent to CLIENT 2 is: 100
+1714499135 CLIENT 1: The maximum value sent to CLIENT 3 is: 98
+1714499135 CLIENT 5: The maximum value sent to CLIENT 3 is: 96
+1714499135 CLIENT 4: The maximum value sent to CLIENT 3 is: 99
+1714499135 CLIENT 2: The maximum value sent to CLIENT 3 is: 97
+1714499135 CLIENT 9: The maximum value sent to CLIENT 3 is: 100
+1714499135 CLIENT 1: The maximum value sent to CLIENT 4 is: 98
+1714499135 CLIENT 2: The maximum value sent to CLIENT 4 is: 96
+1714499135 CLIENT 6: The maximum value sent to CLIENT 4 is: 99
+1714499135 CLIENT 9: The maximum value sent to CLIENT 4 is: 97
+1714499135 CLIENT 5: The maximum value sent to CLIENT 4 is: 100
+1714499135 CLIENT 3: The maximum value sent to CLIENT 5 is: 98
+1714499135 CLIENT 9: The maximum value sent to CLIENT 5 is: 96
+1714499135 CLIENT 1: The maximum value sent to CLIENT 5 is: 99
+1714499135 CLIENT 6: The maximum value sent to CLIENT 5 is: 97
+1714499135 CLIENT 8: The maximum value sent to CLIENT 5 is: 100
+1714499135 CLIENT 5: The maximum value sent to CLIENT 6 is: 98
+1714499135 CLIENT 2: The maximum value sent to CLIENT 6 is: 96
+1714499135 CLIENT 9: The maximum value sent to CLIENT 6 is: 99
+1714499135 CLIENT 4: The maximum value sent to CLIENT 6 is: 97
+1714499135 CLIENT 8: The maximum value sent to CLIENT 6 is: 100
+1714499135 CLIENT 9: The maximum value sent to CLIENT 7 is: 98
+1714499135 CLIENT 3: The maximum value sent to CLIENT 7 is: 96
+1714499135 CLIENT 1: The maximum value sent to CLIENT 7 is: 99
+1714499135 CLIENT 4: The maximum value sent to CLIENT 7 is: 97
+1714499135 CLIENT 5: The maximum value sent to CLIENT 7 is: 100
+1714499135 CLIENT 5: The maximum value sent to CLIENT 8 is: 98
+1714499135 CLIENT 7: The maximum value sent to CLIENT 8 is: 96
+1714499135 CLIENT 4: The maximum value sent to CLIENT 8 is: 99
+1714499135 CLIENT 9: The maximum value sent to CLIENT 8 is: 97
+1714499135 CLIENT 1: The maximum value sent to CLIENT 8 is: 100
+1714499135 CLIENT 2: The maximum value sent to CLIENT 9 is: 98
+1714499135 CLIENT 4: The maximum value sent to CLIENT 9 is: 96
+1714499135 CLIENT 1: The maximum value sent to CLIENT 9 is: 99
+1714499135 CLIENT 3: The maximum value sent to CLIENT 9 is: 97
+1714499135 CLIENT 5: The maximum value sent to CLIENT 9 is: 100
+1714499135 CLIENT 3: The maximum value sent to CLIENT 10 is: 98
+1714499135 CLIENT 1: The maximum value sent to CLIENT 10 is: 96
+1714499135 CLIENT 4: The maximum value sent to CLIENT 10 is: 99
+1714499135 CLIENT 8: The maximum value sent to CLIENT 10 is: 97
+1714499135 CLIENT 5: The maximum value sent to CLIENT 10 is: 100
+1714499135  CLIENT 1: Value received from client 2 is: 98
+1714499135  CLIENT 1: Value received from client 5 is: 96
+1714499135  CLIENT 1: Value received from client 9 is: 99
+1714499135  CLIENT 1: Value received from client 4 is: 97
+1714499135  CLIENT 1: Value received from client 6 is: 100
+1714499135  CLIENT 1: Computed Maximum Value is 100
+1714499135  CLIENT 2: Value received from client 9 is: 98
+1714499135  CLIENT 2: Value received from client 8 is: 96
+1714499135  CLIENT 2: Value received from client 3 is: 99
+1714499135  CLIENT 2: Value received from client 6 is: 97
+1714499135  CLIENT 2: Value received from client 5 is: 100
+1714499135  CLIENT 2: Computed Maximum Value is 100
+1714499135  CLIENT 3: Value received from client 1 is: 98
+1714499135  CLIENT 3: Value received from client 5 is: 96
+1714499135  CLIENT 3: Value received from client 4 is: 99
+1714499135  CLIENT 3: Value received from client 2 is: 97
+1714499135  CLIENT 3: Value received from client 9 is: 100
+1714499135  CLIENT 3: Computed Maximum Value is 100
+1714499135  CLIENT 4: Value received from client 1 is: 98
+1714499135  CLIENT 4: Value received from client 2 is: 96
+1714499135  CLIENT 4: Value received from client 6 is: 99
+1714499135  CLIENT 4: Value received from client 9 is: 97
+1714499135  CLIENT 4: Value received from client 5 is: 100
+1714499135  CLIENT 4: Computed Maximum Value is 100
+1714499135  CLIENT 5: Value received from client 3 is: 98
+1714499135  CLIENT 5: Value received from client 9 is: 96
+1714499135  CLIENT 5: Value received from client 1 is: 99
+1714499135  CLIENT 5: Value received from client 6 is: 97
+1714499135  CLIENT 5: Value received from client 8 is: 100
+1714499135  CLIENT 5: Computed Maximum Value is 100
+1714499135  CLIENT 6: Value received from client 5 is: 98
+1714499135  CLIENT 6: Value received from client 2 is: 96
+1714499135  CLIENT 6: Value received from client 9 is: 99
+1714499135  CLIENT 6: Value received from client 4 is: 97
+1714499135  CLIENT 6: Value received from client 8 is: 100
+1714499135  CLIENT 6: Computed Maximum Value is 100
+1714499135  CLIENT 7: Value received from client 9 is: 98
+1714499135  CLIENT 7: Value received from client 3 is: 96
+1714499135  CLIENT 7: Value received from client 1 is: 99
+1714499135  CLIENT 7: Value received from client 4 is: 97
+1714499135  CLIENT 7: Value received from client 5 is: 100
+1714499135  CLIENT 7: Computed Maximum Value is 100
+1714499135  CLIENT 8: Value received from client 5 is: 98
+1714499135  CLIENT 8: Value received from client 7 is: 96
+1714499135  CLIENT 8: Value received from client 4 is: 99
+1714499135  CLIENT 8: Value received from client 9 is: 97
+1714499135  CLIENT 8: Value received from client 1 is: 100
+1714499135  CLIENT 8: Computed Maximum Value is 100
+1714499135  CLIENT 9: Value received from client 2 is: 98
+1714499135  CLIENT 9: Value received from client 4 is: 96
+1714499135  CLIENT 9: Value received from client 1 is: 99
+1714499135  CLIENT 9: Value received from client 3 is: 97
+1714499135  CLIENT 9: Value received from client 5 is: 100
+1714499135  CLIENT 9: Computed Maximum Value is 100
+1714499135  CLIENT 10: Value received from client 3 is: 98
+1714499135  CLIENT 10: Value received from client 1 is: 96
+1714499135  CLIENT 10: Value received from client 4 is: 99
+1714499135  CLIENT 10: Value received from client 8 is: 97
+1714499135  CLIENT 10: Value received from client 5 is: 100
+1714499135  CLIENT 10: Computed Maximum Value is 100
+1714499135  CLIENT 10 Terminated.
+1714499135  CLIENT 1 Terminated.
+1714499135  CLIENT 2 Terminated.
+1714499135  CLIENT 3 Terminated.
+1714499135  CLIENT 4 Terminated.
+1714499135  CLIENT 5 Terminated.
+1714499135  CLIENT 6 Terminated.
+1714499135  CLIENT 7 Terminated.
+1714499135  CLIENT 8 Terminated.
+1714499135  CLIENT 9 Terminated.

@@ -1,0 +1,1660 @@
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1712164758 SERVER 1: I am acting maliciously for CLIENT 1
+1712164758 SERVER 1: The maximum value sent to CLIENT 1 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1712164758 SERVER 2: I am acting maliciously for CLIENT 1
+1712164758 SERVER 2: The maximum value sent to CLIENT 1 is: 95
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1712164758 SERVER 1: I am acting maliciously for CLIENT 1
+1712164758 SERVER 1: The maximum value sent to CLIENT 1 is: 98
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1712164758 SERVER 2: The maximum value sent to CLIENT 1 is: 97
+1712164758 SERVER 1: I am acting maliciously for CLIENT 1
+1712164758 SERVER 1: The maximum value sent to CLIENT 1 is: 96
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 100
+1712164758 SERVER 1: I am acting maliciously for CLIENT 1
+1712164758 SERVER 1: The maximum value sent to CLIENT 1 is: 99
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1712164758 SERVER 1: The maximum value sent to CLIENT 2 is: 98
+1712164758 SERVER 2: I am acting maliciously for CLIENT 2
+1712164758 SERVER 2: The maximum value sent to CLIENT 2 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1712164758 SERVER 1: The maximum value sent to CLIENT 2 is: 96
+1712164758 SERVER 2: I am acting maliciously for CLIENT 2
+1712164758 SERVER 2: The maximum value sent to CLIENT 2 is: 95
+1712164758 SERVER 2: The maximum value sent to CLIENT 2 is: 99
+1712164758 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1712164758 SERVER 3: I am acting maliciously for CLIENT 2
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1712164758 SERVER 3: I am acting maliciously for CLIENT 2
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1712164758 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 100
+1712164758 SERVER 1: I am acting maliciously for CLIENT 2
+1712164758 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1712164758 SERVER 1: The maximum value sent to CLIENT 3 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1712164758 SERVER 2: The maximum value sent to CLIENT 3 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1712164758 SERVER 2: The maximum value sent to CLIENT 3 is: 96
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1712164758 SERVER 1: The maximum value sent to CLIENT 3 is: 99
+1712164758 SERVER 2: The maximum value sent to CLIENT 3 is: 99
+1712164758 SERVER 2: The maximum value sent to CLIENT 3 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1712164758 SERVER 1: The maximum value sent to CLIENT 3 is: 100
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1712164758 SERVER 2: I am acting maliciously for CLIENT 4
+1712164758 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1712164758 SERVER 4: I am acting maliciously for CLIENT 4
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 95
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1712164758 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1712164758 SERVER 5: I am acting maliciously for CLIENT 4
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1712164758 SERVER 1: I am acting maliciously for CLIENT 4
+1712164758 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1712164758 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1712164758 SERVER 1: I am acting maliciously for CLIENT 4
+1712164758 SERVER 1: The maximum value sent to CLIENT 4 is: 99
+1712164758 SERVER 2: The maximum value sent to CLIENT 4 is: 100
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1712164758 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1712164758 SERVER 3: I am acting maliciously for CLIENT 5
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1712164758 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1712164758 SERVER 3: I am acting maliciously for CLIENT 5
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 95
+1712164758 SERVER 1: The maximum value sent to CLIENT 5 is: 96
+1712164758 SERVER 2: The maximum value sent to CLIENT 5 is: 99
+1712164758 SERVER 1: I am acting maliciously for CLIENT 5
+1712164758 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1712164758 SERVER 4: I am acting maliciously for CLIENT 5
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1712164758 SERVER 2: The maximum value sent to CLIENT 5 is: 97
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1712164758 SERVER 4: I am acting maliciously for CLIENT 5
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1712164758 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1712164758 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1712164758 SERVER 4: I am acting maliciously for CLIENT 5
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 97
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 5 is: 96
+1712164758 SERVER 4: I am acting maliciously for CLIENT 5
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 95
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 96
+1712164758 SERVER 5: The maximum value sent to CLIENT 5 is: 99
+1712164758 SERVER 4: I am acting maliciously for CLIENT 5
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 98
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1712164758 SERVER 5: The maximum value sent to CLIENT 5 is: 97
+1712164758 SERVER 4: I am acting maliciously for CLIENT 5
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1712164758 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1712164758 SERVER 4: I am acting maliciously for CLIENT 5
+1712164758 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1712164758 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1712164758 SERVER 4: I am acting maliciously for CLIENT 1
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 97
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 96
+1712164758 SERVER 4: I am acting maliciously for CLIENT 1
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 95
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1712164758 SERVER 4: I am acting maliciously for CLIENT 1
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1712164758 SERVER 4: I am acting maliciously for CLIENT 1
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 97
+1712164758 SERVER 5: The maximum value sent to CLIENT 1 is: 100
+1712164758 SERVER 4: I am acting maliciously for CLIENT 1
+1712164758 SERVER 4: The maximum value sent to CLIENT 1 is: 99
+1712164758 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1712164758 SERVER 5: The maximum value sent to CLIENT 2 is: 98
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1712164758 SERVER 3: I am acting maliciously for CLIENT 2
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 97
+1712164758 SERVER 5: The maximum value sent to CLIENT 2 is: 96
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1712164758 SERVER 3: I am acting maliciously for CLIENT 2
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 95
+1712164758 SERVER 5: The maximum value sent to CLIENT 2 is: 99
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 99
+1712164758 SERVER 3: I am acting maliciously for CLIENT 2
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1712164758 SERVER 3: I am acting maliciously for CLIENT 2
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1712164758 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1712164758 SERVER 4: The maximum value sent to CLIENT 2 is: 100
+1712164758 SERVER 3: I am acting maliciously for CLIENT 2
+1712164758 SERVER 3: The maximum value sent to CLIENT 2 is: 99
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1712164758 SERVER 4: The maximum value sent to CLIENT 3 is: 98
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 98
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1712164758 SERVER 4: The maximum value sent to CLIENT 3 is: 96
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 99
+1712164758 SERVER 4: The maximum value sent to CLIENT 3 is: 99
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1712164758 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1712164758 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1712164758 SERVER 3: The maximum value sent to CLIENT 3 is: 100
+1712164758 SERVER 5: I am acting maliciously for CLIENT 4
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 97
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 98
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1712164758 SERVER 5: I am acting maliciously for CLIENT 4
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 95
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 96
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 96
+1712164758 SERVER 5: I am acting maliciously for CLIENT 4
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1712164758 SERVER 5: I am acting maliciously for CLIENT 4
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 97
+1712164758 SERVER 5: I am acting maliciously for CLIENT 4
+1712164758 SERVER 5: The maximum value sent to CLIENT 4 is: 99
+1712164758 SERVER 4: The maximum value sent to CLIENT 4 is: 100
+1712164758 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1712164785 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1712164785 SERVER 1: I am acting maliciously for CLIENT 1
+1712164785 SERVER 1: The maximum value sent to CLIENT 1 is: 97
+1712164785 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1712164785 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1712164786 SERVER 2: I am acting maliciously for CLIENT 1
+1712164786 SERVER 2: The maximum value sent to CLIENT 1 is: 95
+1712164786 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1712164786 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1712164786 SERVER 1: I am acting maliciously for CLIENT 1
+1712164786 SERVER 1: The maximum value sent to CLIENT 1 is: 98
+1712164786 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1712164787 SERVER 2: The maximum value sent to CLIENT 1 is: 97
+1712164787 SERVER 1: I am acting maliciously for CLIENT 1
+1712164787 SERVER 1: The maximum value sent to CLIENT 1 is: 96
+1712164787 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1712164787 SERVER 4: The maximum value sent to CLIENT 1 is: 100
+1712164787 SERVER 1: I am acting maliciously for CLIENT 1
+1712164787 SERVER 1: The maximum value sent to CLIENT 1 is: 99
+1712164788 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1712164788 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1712164788 SERVER 1: The maximum value sent to CLIENT 2 is: 98
+1712164788 SERVER 2: I am acting maliciously for CLIENT 2
+1712164788 SERVER 2: The maximum value sent to CLIENT 2 is: 97
+1712164788 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1712164788 SERVER 1: The maximum value sent to CLIENT 2 is: 96
+1712164788 SERVER 2: I am acting maliciously for CLIENT 2
+1712164788 SERVER 2: The maximum value sent to CLIENT 2 is: 95
+1712164788 SERVER 2: The maximum value sent to CLIENT 2 is: 99
+1712164789 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1712164789 SERVER 3: I am acting maliciously for CLIENT 2
+1712164789 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1712164789 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1712164789 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1712164789 SERVER 3: I am acting maliciously for CLIENT 2
+1712164789 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1712164789 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1712164789 SERVER 3: The maximum value sent to CLIENT 2 is: 100
+1712164789 SERVER 1: I am acting maliciously for CLIENT 2
+1712164789 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1712164789 SERVER 1: The maximum value sent to CLIENT 3 is: 98
+1712164789 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1712164789 SERVER 2: The maximum value sent to CLIENT 3 is: 98
+1712164790 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1712164790 SERVER 2: The maximum value sent to CLIENT 3 is: 96
+1712164790 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1712164790 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1712164790 SERVER 1: The maximum value sent to CLIENT 3 is: 99
+1712164790 SERVER 2: The maximum value sent to CLIENT 3 is: 99
+1712164790 SERVER 2: The maximum value sent to CLIENT 3 is: 97
+1712164790 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1712164790 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1712164790 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1712164790 SERVER 1: The maximum value sent to CLIENT 3 is: 100
+1712164790 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1712164790 SERVER 2: I am acting maliciously for CLIENT 4
+1712164790 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1712164791 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1712164791 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1712164791 SERVER 4: I am acting maliciously for CLIENT 4
+1712164791 SERVER 4: The maximum value sent to CLIENT 4 is: 95
+1712164791 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1712164791 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1712164791 SERVER 5: I am acting maliciously for CLIENT 4
+1712164791 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1712164791 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1712164791 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1712164791 SERVER 1: I am acting maliciously for CLIENT 4
+1712164791 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1712164791 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1712164791 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1712164791 SERVER 1: I am acting maliciously for CLIENT 4
+1712164791 SERVER 1: The maximum value sent to CLIENT 4 is: 99
+1712164791 SERVER 2: The maximum value sent to CLIENT 4 is: 100
+1712164791 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1712164791 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1712164791 SERVER 3: I am acting maliciously for CLIENT 5
+1712164791 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1712164791 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1712164791 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1712164791 SERVER 3: I am acting maliciously for CLIENT 5
+1712164791 SERVER 3: The maximum value sent to CLIENT 5 is: 95
+1712164791 SERVER 1: The maximum value sent to CLIENT 5 is: 96
+1712164791 SERVER 2: The maximum value sent to CLIENT 5 is: 99
+1712164792 SERVER 1: I am acting maliciously for CLIENT 5
+1712164792 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1712164792 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1712164792 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1712164792 SERVER 4: I am acting maliciously for CLIENT 5
+1712164792 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1712164792 SERVER 2: The maximum value sent to CLIENT 5 is: 97
+1712164792 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1712164792 SERVER 4: I am acting maliciously for CLIENT 5
+1712164792 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1712164792 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1712164808 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1712164808 SERVER 4: I am acting maliciously for CLIENT 5
+1712164808 SERVER 4: The maximum value sent to CLIENT 5 is: 97
+1712164808 SERVER 3: The maximum value sent to CLIENT 5 is: 98
+1712164808 SERVER 5: The maximum value sent to CLIENT 5 is: 96
+1712164808 SERVER 4: I am acting maliciously for CLIENT 5
+1712164808 SERVER 4: The maximum value sent to CLIENT 5 is: 95
+1712164809 SERVER 3: The maximum value sent to CLIENT 5 is: 96
+1712164809 SERVER 5: The maximum value sent to CLIENT 5 is: 99
+1712164809 SERVER 4: I am acting maliciously for CLIENT 5
+1712164809 SERVER 4: The maximum value sent to CLIENT 5 is: 98
+1712164809 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1712164809 SERVER 5: The maximum value sent to CLIENT 5 is: 97
+1712164810 SERVER 4: I am acting maliciously for CLIENT 5
+1712164810 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1712164810 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1712164810 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1712164810 SERVER 4: I am acting maliciously for CLIENT 5
+1712164810 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1712164810 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1712164811 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1712164811 SERVER 4: I am acting maliciously for CLIENT 1
+1712164811 SERVER 4: The maximum value sent to CLIENT 1 is: 97
+1712164811 SERVER 3: The maximum value sent to CLIENT 1 is: 98
+1712164811 SERVER 5: The maximum value sent to CLIENT 1 is: 96
+1712164811 SERVER 4: I am acting maliciously for CLIENT 1
+1712164811 SERVER 4: The maximum value sent to CLIENT 1 is: 95
+1712164812 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1712164812 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1712164812 SERVER 4: I am acting maliciously for CLIENT 1
+1712164812 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1712164812 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1712164812 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1712164812 SERVER 4: I am acting maliciously for CLIENT 1
+1712164812 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1712164813 SERVER 3: The maximum value sent to CLIENT 1 is: 97
+1712164813 SERVER 5: The maximum value sent to CLIENT 1 is: 100
+1712164813 SERVER 4: I am acting maliciously for CLIENT 1
+1712164813 SERVER 4: The maximum value sent to CLIENT 1 is: 99
+1712164813 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1712164813 SERVER 5: The maximum value sent to CLIENT 2 is: 98
+1712164813 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1712164813 SERVER 3: I am acting maliciously for CLIENT 2
+1712164813 SERVER 3: The maximum value sent to CLIENT 2 is: 97
+1712164814 SERVER 5: The maximum value sent to CLIENT 2 is: 96
+1712164814 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1712164814 SERVER 3: I am acting maliciously for CLIENT 2
+1712164814 SERVER 3: The maximum value sent to CLIENT 2 is: 95
+1712164814 SERVER 5: The maximum value sent to CLIENT 2 is: 99
+1712164814 SERVER 4: The maximum value sent to CLIENT 2 is: 99
+1712164814 SERVER 3: I am acting maliciously for CLIENT 2
+1712164814 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1712164814 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1712164814 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1712164815 SERVER 3: I am acting maliciously for CLIENT 2
+1712164815 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1712164815 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1712164815 SERVER 4: The maximum value sent to CLIENT 2 is: 100
+1712164815 SERVER 3: I am acting maliciously for CLIENT 2
+1712164815 SERVER 3: The maximum value sent to CLIENT 2 is: 99
+1712164815 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1712164815 SERVER 4: The maximum value sent to CLIENT 3 is: 98
+1712164815 SERVER 3: The maximum value sent to CLIENT 3 is: 98
+1712164815 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1712164815 SERVER 4: The maximum value sent to CLIENT 3 is: 96
+1712164815 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1712164815 SERVER 5: The maximum value sent to CLIENT 3 is: 99
+1712164816 SERVER 4: The maximum value sent to CLIENT 3 is: 99
+1712164816 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1712164816 SERVER 5: The maximum value sent to CLIENT 3 is: 97
+1712164816 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1712164816 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1712164816 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1712164816 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1712164816 SERVER 3: The maximum value sent to CLIENT 3 is: 100
+1712164816 SERVER 5: I am acting maliciously for CLIENT 4
+1712164816 SERVER 5: The maximum value sent to CLIENT 4 is: 97
+1712164816 SERVER 4: The maximum value sent to CLIENT 4 is: 98
+1712164816 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1712164816 SERVER 5: I am acting maliciously for CLIENT 4
+1712164816 SERVER 5: The maximum value sent to CLIENT 4 is: 95
+1712164816 SERVER 4: The maximum value sent to CLIENT 4 is: 96
+1712164816 SERVER 3: The maximum value sent to CLIENT 4 is: 96
+1712164816 SERVER 5: I am acting maliciously for CLIENT 4
+1712164816 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1712164816 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1712164816 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1712164816 SERVER 5: I am acting maliciously for CLIENT 4
+1712164816 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1712164817 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1712164817 SERVER 3: The maximum value sent to CLIENT 4 is: 97
+1712164817 SERVER 5: I am acting maliciously for CLIENT 4
+1712164817 SERVER 5: The maximum value sent to CLIENT 4 is: 99
+1712164817 SERVER 4: The maximum value sent to CLIENT 4 is: 100
+1712164817 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1713873886 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1713873888 SERVER 1: I am acting maliciously for CLIENT 1
+1713873888 SERVER 1: The maximum value sent to CLIENT 1 is: 97
+1713873890 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1713873891 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1713873893 SERVER 2: I am acting maliciously for CLIENT 1
+1713873893 SERVER 2: The maximum value sent to CLIENT 1 is: 95
+1713873903 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1713873903 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1713873903 SERVER 1: I am acting maliciously for CLIENT 1
+1713873903 SERVER 1: The maximum value sent to CLIENT 1 is: 98
+1713873903 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1713873903 SERVER 2: The maximum value sent to CLIENT 1 is: 97
+1713873903 SERVER 1: I am acting maliciously for CLIENT 1
+1713873903 SERVER 1: The maximum value sent to CLIENT 1 is: 96
+1713873903 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1713873903 SERVER 4: The maximum value sent to CLIENT 1 is: 100
+1713873903 SERVER 1: I am acting maliciously for CLIENT 1
+1713873903 SERVER 1: The maximum value sent to CLIENT 1 is: 99
+1713873903 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1713873903 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1713873903 SERVER 1: The maximum value sent to CLIENT 2 is: 98
+1713873903 SERVER 2: I am acting maliciously for CLIENT 2
+1713873903 SERVER 2: The maximum value sent to CLIENT 2 is: 97
+1713873903 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1713873903 SERVER 1: The maximum value sent to CLIENT 2 is: 96
+1713873903 SERVER 2: I am acting maliciously for CLIENT 2
+1713873903 SERVER 2: The maximum value sent to CLIENT 2 is: 95
+1713873903 SERVER 2: The maximum value sent to CLIENT 2 is: 99
+1713873903 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1713873903 SERVER 3: I am acting maliciously for CLIENT 2
+1713873903 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1713873903 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1713873903 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1713873903 SERVER 3: I am acting maliciously for CLIENT 2
+1713873903 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1713873903 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1713873903 SERVER 3: The maximum value sent to CLIENT 2 is: 100
+1713873903 SERVER 1: I am acting maliciously for CLIENT 2
+1713873903 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1713873903 SERVER 1: The maximum value sent to CLIENT 3 is: 98
+1713873903 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1713873903 SERVER 2: The maximum value sent to CLIENT 3 is: 98
+1713873903 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1713873903 SERVER 2: The maximum value sent to CLIENT 3 is: 96
+1713873903 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1713873903 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1713873903 SERVER 1: The maximum value sent to CLIENT 3 is: 99
+1713873903 SERVER 2: The maximum value sent to CLIENT 3 is: 99
+1713873903 SERVER 2: The maximum value sent to CLIENT 3 is: 97
+1713873903 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1713873903 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1713873903 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1713873903 SERVER 1: The maximum value sent to CLIENT 3 is: 100
+1713873903 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1713873904 SERVER 2: I am acting maliciously for CLIENT 4
+1713873904 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1713873904 SERVER 4: I am acting maliciously for CLIENT 4
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 95
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1713873904 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1713873904 SERVER 5: I am acting maliciously for CLIENT 4
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1713873904 SERVER 1: I am acting maliciously for CLIENT 4
+1713873904 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1713873904 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1713873904 SERVER 1: I am acting maliciously for CLIENT 4
+1713873904 SERVER 1: The maximum value sent to CLIENT 4 is: 99
+1713873904 SERVER 2: The maximum value sent to CLIENT 4 is: 100
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1713873904 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1713873904 SERVER 3: I am acting maliciously for CLIENT 5
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1713873904 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713873904 SERVER 3: I am acting maliciously for CLIENT 5
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 95
+1713873904 SERVER 1: The maximum value sent to CLIENT 5 is: 96
+1713873904 SERVER 2: The maximum value sent to CLIENT 5 is: 99
+1713873904 SERVER 1: I am acting maliciously for CLIENT 5
+1713873904 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1713873904 SERVER 4: I am acting maliciously for CLIENT 5
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713873904 SERVER 2: The maximum value sent to CLIENT 5 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1713873904 SERVER 4: I am acting maliciously for CLIENT 5
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1713873904 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1713873904 SERVER 2: The maximum value sent to CLIENT 6 is: 98
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 98
+1713873904 SERVER 4: I am acting maliciously for CLIENT 6
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 97
+1713873904 SERVER 2: The maximum value sent to CLIENT 6 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 96
+1713873904 SERVER 5: I am acting maliciously for CLIENT 6
+1713873904 SERVER 5: The maximum value sent to CLIENT 6 is: 95
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 99
+1713873904 SERVER 1: I am acting maliciously for CLIENT 6
+1713873904 SERVER 1: The maximum value sent to CLIENT 6 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 97
+1713873904 SERVER 1: I am acting maliciously for CLIENT 6
+1713873904 SERVER 1: The maximum value sent to CLIENT 6 is: 96
+1713873904 SERVER 1: The maximum value sent to CLIENT 6 is: 100
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 100
+1713873904 SERVER 3: I am acting maliciously for CLIENT 6
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 98
+1713873904 SERVER 1: The maximum value sent to CLIENT 7 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 7 is: 98
+1713873904 SERVER 1: The maximum value sent to CLIENT 7 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 96
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 99
+1713873904 SERVER 1: The maximum value sent to CLIENT 7 is: 99
+1713873904 SERVER 1: The maximum value sent to CLIENT 7 is: 97
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 100
+1713873904 SERVER 1: The maximum value sent to CLIENT 7 is: 100
+1713873904 SERVER 5: The maximum value sent to CLIENT 7 is: 100
+1713873904 SERVER 5: The maximum value sent to CLIENT 7 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 98
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 7 is: 96
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 96
+1713873904 SERVER 5: The maximum value sent to CLIENT 7 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 99
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 99
+1713873904 SERVER 5: The maximum value sent to CLIENT 7 is: 97
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 97
+1713873904 SERVER 5: The maximum value sent to CLIENT 7 is: 100
+1713873904 SERVER 4: The maximum value sent to CLIENT 7 is: 100
+1713873904 SERVER 3: The maximum value sent to CLIENT 7 is: 100
+1713873904 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1713873904 SERVER 4: I am acting maliciously for CLIENT 1
+1713873904 SERVER 4: The maximum value sent to CLIENT 1 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 1 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 1 is: 96
+1713873904 SERVER 4: I am acting maliciously for CLIENT 1
+1713873904 SERVER 4: The maximum value sent to CLIENT 1 is: 95
+1713873904 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1713873904 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1713873904 SERVER 4: I am acting maliciously for CLIENT 1
+1713873904 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1713873904 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1713873904 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1713873904 SERVER 4: I am acting maliciously for CLIENT 1
+1713873904 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 1 is: 97
+1713873904 SERVER 5: The maximum value sent to CLIENT 1 is: 100
+1713873904 SERVER 4: I am acting maliciously for CLIENT 1
+1713873904 SERVER 4: The maximum value sent to CLIENT 1 is: 99
+1713873904 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1713873904 SERVER 5: The maximum value sent to CLIENT 2 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1713873904 SERVER 3: I am acting maliciously for CLIENT 2
+1713873904 SERVER 3: The maximum value sent to CLIENT 2 is: 97
+1713873904 SERVER 5: The maximum value sent to CLIENT 2 is: 96
+1713873904 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1713873904 SERVER 3: I am acting maliciously for CLIENT 2
+1713873904 SERVER 3: The maximum value sent to CLIENT 2 is: 95
+1713873904 SERVER 5: The maximum value sent to CLIENT 2 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 2 is: 99
+1713873904 SERVER 3: I am acting maliciously for CLIENT 2
+1713873904 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1713873904 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1713873904 SERVER 3: I am acting maliciously for CLIENT 2
+1713873904 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1713873904 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1713873904 SERVER 4: The maximum value sent to CLIENT 2 is: 100
+1713873904 SERVER 3: I am acting maliciously for CLIENT 2
+1713873904 SERVER 3: The maximum value sent to CLIENT 2 is: 99
+1713873904 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 3 is: 98
+1713873904 SERVER 3: The maximum value sent to CLIENT 3 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1713873904 SERVER 4: The maximum value sent to CLIENT 3 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1713873904 SERVER 5: The maximum value sent to CLIENT 3 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 3 is: 99
+1713873904 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1713873904 SERVER 5: The maximum value sent to CLIENT 3 is: 97
+1713873904 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1713873904 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1713873904 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1713873904 SERVER 3: The maximum value sent to CLIENT 3 is: 100
+1713873904 SERVER 5: I am acting maliciously for CLIENT 4
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 97
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 98
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1713873904 SERVER 5: I am acting maliciously for CLIENT 4
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 95
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 96
+1713873904 SERVER 5: I am acting maliciously for CLIENT 4
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1713873904 SERVER 5: I am acting maliciously for CLIENT 4
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 97
+1713873904 SERVER 5: I am acting maliciously for CLIENT 4
+1713873904 SERVER 5: The maximum value sent to CLIENT 4 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 4 is: 100
+1713873904 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1713873904 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1713873904 SERVER 4: I am acting maliciously for CLIENT 5
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 97
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 5 is: 96
+1713873904 SERVER 4: I am acting maliciously for CLIENT 5
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 95
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 96
+1713873904 SERVER 5: The maximum value sent to CLIENT 5 is: 99
+1713873904 SERVER 4: I am acting maliciously for CLIENT 5
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 98
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1713873904 SERVER 5: The maximum value sent to CLIENT 5 is: 97
+1713873904 SERVER 4: I am acting maliciously for CLIENT 5
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1713873904 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1713873904 SERVER 4: I am acting maliciously for CLIENT 5
+1713873904 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1713873904 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1713873904 SERVER 5: The maximum value sent to CLIENT 6 is: 98
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 98
+1713873904 SERVER 3: I am acting maliciously for CLIENT 6
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 97
+1713873904 SERVER 5: The maximum value sent to CLIENT 6 is: 96
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 96
+1713873904 SERVER 3: I am acting maliciously for CLIENT 6
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 95
+1713873904 SERVER 5: The maximum value sent to CLIENT 6 is: 99
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 99
+1713873904 SERVER 3: I am acting maliciously for CLIENT 6
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 98
+1713873904 SERVER 5: The maximum value sent to CLIENT 6 is: 97
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 97
+1713873904 SERVER 3: I am acting maliciously for CLIENT 6
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 96
+1713873904 SERVER 5: The maximum value sent to CLIENT 6 is: 100
+1713873904 SERVER 4: The maximum value sent to CLIENT 6 is: 100
+1713873904 SERVER 3: I am acting maliciously for CLIENT 6
+1713873904 SERVER 3: The maximum value sent to CLIENT 6 is: 99
+1713878192 SERVER 6: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 1: I am acting maliciously for CLIENT 1
+1713878192 SERVER 1: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 5: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 8: I am acting maliciously for CLIENT 1
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 89
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 6: I am acting maliciously for CLIENT 1
+1713878192 SERVER 6: The maximum value sent to CLIENT 1 is: 89
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 9: I am acting maliciously for CLIENT 1
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 91
+1713878192 SERVER 5: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 1: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 6: I am acting maliciously for CLIENT 1
+1713878192 SERVER 6: The maximum value sent to CLIENT 1 is: 91
+1713878192 SERVER 1: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 8: I am acting maliciously for CLIENT 1
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 1: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 2: I am acting maliciously for CLIENT 1
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 5: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 4: I am acting maliciously for CLIENT 1
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 8: I am acting maliciously for CLIENT 1
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 1: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 6: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 5: I am acting maliciously for CLIENT 1
+1713878192 SERVER 5: The maximum value sent to CLIENT 1 is: 94
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 4: I am acting maliciously for CLIENT 1
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 94
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 8: I am acting maliciously for CLIENT 1
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 1: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 6: I am acting maliciously for CLIENT 1
+1713878192 SERVER 6: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 5: I am acting maliciously for CLIENT 1
+1713878192 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 8: I am acting maliciously for CLIENT 1
+1713878192 SERVER 8: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 6: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 1: I am acting maliciously for CLIENT 1
+1713878192 SERVER 1: The maximum value sent to CLIENT 1 is: 85
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 85
+1713878192 SERVER 5: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 1: I am acting maliciously for CLIENT 2
+1713878192 SERVER 1: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 8: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 6: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 1: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 3: I am acting maliciously for CLIENT 2
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 89
+1713878192 SERVER 8: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 5: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 10: I am acting maliciously for CLIENT 2
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 91
+1713878192 SERVER 5: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 1: I am acting maliciously for CLIENT 2
+1713878192 SERVER 1: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 5: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 1: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 5: I am acting maliciously for CLIENT 2
+1713878192 SERVER 5: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 6: I am acting maliciously for CLIENT 2
+1713878192 SERVER 6: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 1: I am acting maliciously for CLIENT 2
+1713878192 SERVER 1: The maximum value sent to CLIENT 2 is: 94
+1713878192 SERVER 5: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 6: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 8: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 2: I am acting maliciously for CLIENT 2
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 6: I am acting maliciously for CLIENT 2
+1713878192 SERVER 6: The maximum value sent to CLIENT 2 is: 85
+1713878192 SERVER 8: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 1: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 6: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 9: I am acting maliciously for CLIENT 3
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 8: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 6: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 89
+1713878192 SERVER 5: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 8: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 6: I am acting maliciously for CLIENT 3
+1713878192 SERVER 6: The maximum value sent to CLIENT 3 is: 91
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 6: I am acting maliciously for CLIENT 3
+1713878192 SERVER 6: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 1: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 6: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 1: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 9: I am acting maliciously for CLIENT 3
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 5: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 1: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 10: I am acting maliciously for CLIENT 3
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 8: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 5: I am acting maliciously for CLIENT 3
+1713878192 SERVER 5: The maximum value sent to CLIENT 3 is: 94
+1713878192 SERVER 6: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 8: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 8: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 3: I am acting maliciously for CLIENT 3
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 6: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 1: I am acting maliciously for CLIENT 3
+1713878192 SERVER 1: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 1: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 5: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 85
+1713878192 SERVER 8: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 9: I am acting maliciously for CLIENT 4
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 1: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 5: I am acting maliciously for CLIENT 4
+1713878192 SERVER 5: The maximum value sent to CLIENT 4 is: 89
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 8: I am acting maliciously for CLIENT 4
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 89
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 6: I am acting maliciously for CLIENT 4
+1713878192 SERVER 6: The maximum value sent to CLIENT 4 is: 91
+1713878192 SERVER 1: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 5: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 8: I am acting maliciously for CLIENT 4
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 91
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 4: I am acting maliciously for CLIENT 4
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 6: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 8: I am acting maliciously for CLIENT 4
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 7: I am acting maliciously for CLIENT 4
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 6: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 1: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 1: I am acting maliciously for CLIENT 4
+1713878192 SERVER 1: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 7: I am acting maliciously for CLIENT 4
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 94
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 5: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 94
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 1: I am acting maliciously for CLIENT 4
+1713878192 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 5: I am acting maliciously for CLIENT 4
+1713878192 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 8: I am acting maliciously for CLIENT 4
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 5: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 6: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 85
+1713878192 SERVER 8: The maximum value sent to CLIENT 4 is: 86
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 86
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 86
+1713878192 SERVER 6: I am acting maliciously for CLIENT 4
+1713878192 SERVER 6: The maximum value sent to CLIENT 4 is: 85
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 86
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 8: I am acting maliciously for CLIENT 5
+1713878192 SERVER 8: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 4: I am acting maliciously for CLIENT 5
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 5: I am acting maliciously for CLIENT 5
+1713878192 SERVER 5: The maximum value sent to CLIENT 5 is: 89
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 6: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 1: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 4: I am acting maliciously for CLIENT 5
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 89
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 5: I am acting maliciously for CLIENT 5
+1713878192 SERVER 5: The maximum value sent to CLIENT 5 is: 91
+1713878192 SERVER 1: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 10: I am acting maliciously for CLIENT 5
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 91
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 5: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 1: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 8: I am acting maliciously for CLIENT 5
+1713878192 SERVER 8: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 5: I am acting maliciously for CLIENT 5
+1713878192 SERVER 5: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 6: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 9: I am acting maliciously for CLIENT 5
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 5: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 1: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 4: I am acting maliciously for CLIENT 5
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 6: I am acting maliciously for CLIENT 5
+1713878192 SERVER 6: The maximum value sent to CLIENT 5 is: 94
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 8: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 94
+1713878192 SERVER 5: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 8: I am acting maliciously for CLIENT 5
+1713878192 SERVER 8: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 6: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 1: I am acting maliciously for CLIENT 5
+1713878192 SERVER 1: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 6: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 10: I am acting maliciously for CLIENT 5
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 8: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 1: I am acting maliciously for CLIENT 5
+1713878192 SERVER 1: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 4: I am acting maliciously for CLIENT 5
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 85
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 8: I am acting maliciously for CLIENT 5
+1713878192 SERVER 8: The maximum value sent to CLIENT 5 is: 85
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 89
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 90
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 89
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 91
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 91
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 93
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 92
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 98
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 94
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 95
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 94
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 97
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 96
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 100
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1713878192 SERVER 2: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 7: I am acting maliciously for CLIENT 5
+1713878192 SERVER 7: The maximum value sent to CLIENT 5 is: 85
+1713878192 SERVER 9: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 4: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 10: The maximum value sent to CLIENT 5 is: 86
+1713878192 SERVER 3: I am acting maliciously for CLIENT 5
+1713878192 SERVER 3: The maximum value sent to CLIENT 5 is: 85
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 89
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 90
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 89
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 91
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 91
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 93
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 92
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 98
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 94
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 95
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 94
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 97
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 100
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1713878192 SERVER 2: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 7: I am acting maliciously for CLIENT 1
+1713878192 SERVER 7: The maximum value sent to CLIENT 1 is: 85
+1713878192 SERVER 9: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 4: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 10: The maximum value sent to CLIENT 1 is: 86
+1713878192 SERVER 3: I am acting maliciously for CLIENT 1
+1713878192 SERVER 3: The maximum value sent to CLIENT 1 is: 85
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 89
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 90
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 91
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 92
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 93
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 98
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 94
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 95
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 97
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 99
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 100
+1713878192 SERVER 2: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 7: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 9: I am acting maliciously for CLIENT 2
+1713878192 SERVER 9: The maximum value sent to CLIENT 2 is: 85
+1713878192 SERVER 4: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 10: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 3: The maximum value sent to CLIENT 2 is: 86
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 89
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 90
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 91
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 92
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 93
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 98
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 94
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 95
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 96
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 99
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 100
+1713878192 SERVER 2: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 7: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 9: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 4: I am acting maliciously for CLIENT 3
+1713878192 SERVER 4: The maximum value sent to CLIENT 3 is: 85
+1713878192 SERVER 10: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 3: The maximum value sent to CLIENT 3 is: 86
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 89
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 89
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 90
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 91
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 91
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 92
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 93
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 98
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 94
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 94
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 95
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 96
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 97
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 99
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1713878192 SERVER 2: I am acting maliciously for CLIENT 4
+1713878192 SERVER 2: The maximum value sent to CLIENT 4 is: 85
+1713878192 SERVER 7: The maximum value sent to CLIENT 4 is: 86
+1713878192 SERVER 9: The maximum value sent to CLIENT 4 is: 86
+1713878192 SERVER 4: The maximum value sent to CLIENT 4 is: 86
+1713878192 SERVER 10: I am acting maliciously for CLIENT 4
+1713878192 SERVER 10: The maximum value sent to CLIENT 4 is: 85
+1713878192 SERVER 3: The maximum value sent to CLIENT 4 is: 86
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1713882638 SERVER 1: I am acting maliciously for CLIENT 1
+1713882638 SERVER 1: The maximum value sent to CLIENT 1 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1713882638 SERVER 2: I am acting maliciously for CLIENT 1
+1713882638 SERVER 2: The maximum value sent to CLIENT 1 is: 95
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1713882638 SERVER 1: I am acting maliciously for CLIENT 1
+1713882638 SERVER 1: The maximum value sent to CLIENT 1 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1713882638 SERVER 2: The maximum value sent to CLIENT 1 is: 97
+1713882638 SERVER 1: I am acting maliciously for CLIENT 1
+1713882638 SERVER 1: The maximum value sent to CLIENT 1 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 100
+1713882638 SERVER 1: I am acting maliciously for CLIENT 1
+1713882638 SERVER 1: The maximum value sent to CLIENT 1 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1713882638 SERVER 1: The maximum value sent to CLIENT 2 is: 98
+1713882638 SERVER 2: I am acting maliciously for CLIENT 2
+1713882638 SERVER 2: The maximum value sent to CLIENT 2 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1713882638 SERVER 1: The maximum value sent to CLIENT 2 is: 96
+1713882638 SERVER 2: I am acting maliciously for CLIENT 2
+1713882638 SERVER 2: The maximum value sent to CLIENT 2 is: 95
+1713882638 SERVER 2: The maximum value sent to CLIENT 2 is: 99
+1713882638 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1713882638 SERVER 3: I am acting maliciously for CLIENT 2
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1713882638 SERVER 3: I am acting maliciously for CLIENT 2
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 100
+1713882638 SERVER 1: I am acting maliciously for CLIENT 2
+1713882638 SERVER 1: The maximum value sent to CLIENT 2 is: 99
+1713882638 SERVER 1: The maximum value sent to CLIENT 3 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1713882638 SERVER 2: The maximum value sent to CLIENT 3 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1713882638 SERVER 2: The maximum value sent to CLIENT 3 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1713882638 SERVER 1: The maximum value sent to CLIENT 3 is: 99
+1713882638 SERVER 2: The maximum value sent to CLIENT 3 is: 99
+1713882638 SERVER 2: The maximum value sent to CLIENT 3 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1713882638 SERVER 1: The maximum value sent to CLIENT 3 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1713882638 SERVER 2: I am acting maliciously for CLIENT 4
+1713882638 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1713882638 SERVER 4: I am acting maliciously for CLIENT 4
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 95
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1713882638 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1713882638 SERVER 5: I am acting maliciously for CLIENT 4
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1713882638 SERVER 1: I am acting maliciously for CLIENT 4
+1713882638 SERVER 1: The maximum value sent to CLIENT 4 is: 96
+1713882638 SERVER 2: The maximum value sent to CLIENT 4 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1713882638 SERVER 1: I am acting maliciously for CLIENT 4
+1713882638 SERVER 1: The maximum value sent to CLIENT 4 is: 99
+1713882638 SERVER 2: The maximum value sent to CLIENT 4 is: 100
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1713882638 SERVER 3: I am acting maliciously for CLIENT 5
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1713882638 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713882638 SERVER 3: I am acting maliciously for CLIENT 5
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 95
+1713882638 SERVER 1: The maximum value sent to CLIENT 5 is: 96
+1713882638 SERVER 2: The maximum value sent to CLIENT 5 is: 99
+1713882638 SERVER 1: I am acting maliciously for CLIENT 5
+1713882638 SERVER 1: The maximum value sent to CLIENT 5 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1713882638 SERVER 4: I am acting maliciously for CLIENT 5
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713882638 SERVER 2: The maximum value sent to CLIENT 5 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1713882638 SERVER 4: I am acting maliciously for CLIENT 5
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1713882638 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1713882638 SERVER 2: The maximum value sent to CLIENT 6 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 98
+1713882638 SERVER 4: I am acting maliciously for CLIENT 6
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 97
+1713882638 SERVER 2: The maximum value sent to CLIENT 6 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 96
+1713882638 SERVER 5: I am acting maliciously for CLIENT 6
+1713882638 SERVER 5: The maximum value sent to CLIENT 6 is: 95
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 99
+1713882638 SERVER 1: I am acting maliciously for CLIENT 6
+1713882638 SERVER 1: The maximum value sent to CLIENT 6 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 97
+1713882638 SERVER 1: I am acting maliciously for CLIENT 6
+1713882638 SERVER 1: The maximum value sent to CLIENT 6 is: 96
+1713882638 SERVER 1: The maximum value sent to CLIENT 6 is: 100
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 100
+1713882638 SERVER 3: I am acting maliciously for CLIENT 6
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 98
+1713882638 SERVER 1: The maximum value sent to CLIENT 7 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 7 is: 98
+1713882638 SERVER 1: The maximum value sent to CLIENT 7 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 96
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 99
+1713882638 SERVER 1: The maximum value sent to CLIENT 7 is: 99
+1713882638 SERVER 1: The maximum value sent to CLIENT 7 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 100
+1713882638 SERVER 1: The maximum value sent to CLIENT 7 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 7 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 7 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 7 is: 96
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 7 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 99
+1713882638 SERVER 5: The maximum value sent to CLIENT 7 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 97
+1713882638 SERVER 5: The maximum value sent to CLIENT 7 is: 100
+1713882638 SERVER 4: The maximum value sent to CLIENT 7 is: 100
+1713882638 SERVER 3: The maximum value sent to CLIENT 7 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 98
+1713882638 SERVER 4: I am acting maliciously for CLIENT 1
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 96
+1713882638 SERVER 4: I am acting maliciously for CLIENT 1
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 95
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 99
+1713882638 SERVER 4: I am acting maliciously for CLIENT 1
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 99
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 97
+1713882638 SERVER 4: I am acting maliciously for CLIENT 1
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 97
+1713882638 SERVER 5: The maximum value sent to CLIENT 1 is: 100
+1713882638 SERVER 4: I am acting maliciously for CLIENT 1
+1713882638 SERVER 4: The maximum value sent to CLIENT 1 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 1 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 2 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 98
+1713882638 SERVER 3: I am acting maliciously for CLIENT 2
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 97
+1713882638 SERVER 5: The maximum value sent to CLIENT 2 is: 96
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 96
+1713882638 SERVER 3: I am acting maliciously for CLIENT 2
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 95
+1713882638 SERVER 5: The maximum value sent to CLIENT 2 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 99
+1713882638 SERVER 3: I am acting maliciously for CLIENT 2
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 2 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 97
+1713882638 SERVER 3: I am acting maliciously for CLIENT 2
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 2 is: 100
+1713882638 SERVER 4: The maximum value sent to CLIENT 2 is: 100
+1713882638 SERVER 3: I am acting maliciously for CLIENT 2
+1713882638 SERVER 3: The maximum value sent to CLIENT 2 is: 99
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 3 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 96
+1713882638 SERVER 4: The maximum value sent to CLIENT 3 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 3 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 99
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 3 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 97
+1713882638 SERVER 5: The maximum value sent to CLIENT 3 is: 100
+1713882638 SERVER 4: The maximum value sent to CLIENT 3 is: 100
+1713882638 SERVER 3: The maximum value sent to CLIENT 3 is: 100
+1713882638 SERVER 5: I am acting maliciously for CLIENT 4
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 98
+1713882638 SERVER 5: I am acting maliciously for CLIENT 4
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 95
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 96
+1713882638 SERVER 5: I am acting maliciously for CLIENT 4
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 99
+1713882638 SERVER 5: I am acting maliciously for CLIENT 4
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 96
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 97
+1713882638 SERVER 5: I am acting maliciously for CLIENT 4
+1713882638 SERVER 5: The maximum value sent to CLIENT 4 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 4 is: 100
+1713882638 SERVER 3: The maximum value sent to CLIENT 4 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 5 is: 98
+1713882638 SERVER 4: I am acting maliciously for CLIENT 5
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 97
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 5 is: 96
+1713882638 SERVER 4: I am acting maliciously for CLIENT 5
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 95
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 5 is: 99
+1713882638 SERVER 4: I am acting maliciously for CLIENT 5
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 98
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 99
+1713882638 SERVER 5: The maximum value sent to CLIENT 5 is: 97
+1713882638 SERVER 4: I am acting maliciously for CLIENT 5
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 96
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 97
+1713882638 SERVER 5: The maximum value sent to CLIENT 5 is: 100
+1713882638 SERVER 4: I am acting maliciously for CLIENT 5
+1713882638 SERVER 4: The maximum value sent to CLIENT 5 is: 99
+1713882638 SERVER 3: The maximum value sent to CLIENT 5 is: 100
+1713882638 SERVER 5: The maximum value sent to CLIENT 6 is: 98
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 98
+1713882638 SERVER 3: I am acting maliciously for CLIENT 6
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 97
+1713882638 SERVER 5: The maximum value sent to CLIENT 6 is: 96
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 96
+1713882638 SERVER 3: I am acting maliciously for CLIENT 6
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 95
+1713882638 SERVER 5: The maximum value sent to CLIENT 6 is: 99
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 99
+1713882638 SERVER 3: I am acting maliciously for CLIENT 6
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 98
+1713882638 SERVER 5: The maximum value sent to CLIENT 6 is: 97
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 97
+1713882638 SERVER 3: I am acting maliciously for CLIENT 6
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 96
+1713882638 SERVER 5: The maximum value sent to CLIENT 6 is: 100
+1713882638 SERVER 4: The maximum value sent to CLIENT 6 is: 100
+1713882638 SERVER 3: I am acting maliciously for CLIENT 6
+1713882638 SERVER 3: The maximum value sent to CLIENT 6 is: 99

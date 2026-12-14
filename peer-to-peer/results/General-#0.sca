@@ -1,0 +1,582 @@
+version 3
+run General-0-20240430-23:15:33-21348
+attr configname General
+attr datetime 20240430-23:15:33
+attr datetimef 20240430-231533
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network MyNetwork
+attr processid 21348
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network MyNetwork
+
+par MyNetwork.client1.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client1.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client1.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[0].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[0].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[0].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client2.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client2.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client2.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[1].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[1].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[1].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client3.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client3.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client3.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[2].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[2].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[2].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client4.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client4.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client4.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[3].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[3].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[3].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client5.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client5.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client5.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[4].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[4].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[4].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client6.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client6.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client6.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[5].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[5].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[5].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client7.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client7.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client7.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[6].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[6].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[6].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client8.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client8.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client8.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[7].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[7].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[7].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client9.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client9.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client9.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client10.outboundClients[8].channel typename "\"ned.DelayChannel\""
+par MyNetwork.client10.outboundClients[8].channel disabled false
+attr mutable ""
+par MyNetwork.client10.outboundClients[8].channel delay 0.2s
+attr mutable ""
+attr unit s
+par MyNetwork.client1 typename "\"ClientNode\""
+par MyNetwork.client1 id 1
+par MyNetwork.client2 typename "\"ClientNode\""
+par MyNetwork.client2 id 2
+par MyNetwork.client3 typename "\"ClientNode\""
+par MyNetwork.client3 id 3
+par MyNetwork.client4 typename "\"ClientNode\""
+par MyNetwork.client4 id 4
+par MyNetwork.client5 typename "\"ClientNode\""
+par MyNetwork.client5 id 5
+par MyNetwork.client6 typename "\"ClientNode\""
+par MyNetwork.client6 id 6
+par MyNetwork.client7 typename "\"ClientNode\""
+par MyNetwork.client7 id 7
+par MyNetwork.client8 typename "\"ClientNode\""
+par MyNetwork.client8 id 8
+par MyNetwork.client9 typename "\"ClientNode\""
+par MyNetwork.client9 id 9
+par MyNetwork.client10 typename "\"ClientNode\""
+par MyNetwork.client10 id 10
+par MyNetwork typename "\"MyNetwork\""
+
